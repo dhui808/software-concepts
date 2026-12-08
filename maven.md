@@ -1,3 +1,7 @@
+### <dependencyManagement>
+	The <dependencyManagement> section in a Maven pom.xml centralizes and standardizes dependency versions, scopes,  
+	and exclusions without actually adding those libraries to your project.
+
 ### Parent-child inheritance
 	parent.dependencymanagement: a list of dependencies (mentioned with version) that can be referred by all 
 	sub-projects without mentioning version, but only group & artifact ids
