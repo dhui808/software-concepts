@@ -20,9 +20,7 @@ Note: there was a merge request for merging revert commit 1234567 into main - no
 
 ### Undo the latest commit that is pushed to remote 
 	git reset HEAD~1 --soft
-	#rollback the change
-	git add .
-	git commit -m "roll back the last commit"
+	# rollback the change
 	git push --force-with-lease
 	
 ### Discard local changes to all unstaged files, permanently: 
